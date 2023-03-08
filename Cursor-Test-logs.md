@@ -1044,7 +1044,7 @@ ok  	github.com/hajimehoshi/ebiten/v2/text	(cached)
 FAIL
 ```
 
-## After test log
+## After changes
 
 ```
 ?   	github.com/hajimehoshi/ebiten/v2/audio/mp3	[no test files]
